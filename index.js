@@ -1,4 +1,4 @@
-import { TikTokLiveConnection } from 'tiktok-live-connector';
+import TikTokLiveConnection from 'tiktok-live-connector';
 import { createClient } from '@supabase/supabase-js';
 
 const tiktokUsername = 'El_primo_de_bean';
